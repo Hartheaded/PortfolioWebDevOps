@@ -1,0 +1,23 @@
+networks:
+  web:
+services:
+  # reverse-proxy:
+  #   image: httpd:alpine
+  #   restart: unless-stopped
+  #   ports:
+  #     - "80:8080"
+  #     - "443:8081"
+  #   volumes:
+  #     - ~/apache2:/private/etc/apache2/
+  httpd:
+    image: httpd:alpine
+    container_name: httpd
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+      - "8787:443"
+    volumes:
+      - $PWD/html:/usr/local/apache2/htdocs/:ro
+    networks:
+      - web
+  

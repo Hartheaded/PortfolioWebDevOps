@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maze Hart: IT Operations Support Specialist II. Homelab, automation, and cloud projects.">
+    <meta name="theme-color" content="#28262f">
+    <title>Hartheaded Labs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Rubik+Glitch&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Mobile top bar (hidden on desktop) -->
+    <header class="mobilebar">
+        <a href="#top" class="mobilebar-title">Hartheaded Labs</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="sidebar">
+            <i class="fa fa-bars" aria-hidden="true"></i>
+        </button>
+    </header>
+
+    <div class="layout">
+        <!-- Sidebar: profile, contact, navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="profile">
+                <img src="assets/images/me.jpg" class="myimg" alt="A picture of me!" title="me!">
+                <h1>Maze Hart</h1>
+                <p class="tagline">IT Operations Support Specialist II</p>
+            </div>
+
+            <div class="button-group">
+                <a class="button" href="https://www.linkedin.com/in/mason-j-hart/" target="_blank" rel="noopener" aria-label="LinkedIn" title="Connect with me on LinkedIn!">
+                    <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a class="button" href="https://github.com/Hartheaded" target="_blank" rel="noopener" aria-label="GitHub" title="See my code on GitHub!">
+                    <i class="fa fa-github" aria-hidden="true"></i>
+                </a>
+                <a class="button" href="mailto:mazehart@jointharts.com" aria-label="Email" title="Shoot me an email!">
+                    <i class="fa fa-envelope" aria-hidden="true"></i>
+                </a>
+                <a class="button" href="assets/documents/Maze_Hart_Resume.pdf" target="_blank" rel="noopener" aria-label="Resume" title="Check out my resume!">
+                    <i class="fa fa-file" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <nav class="nav">
+                <a href="#aboutme">About Me</a>
+                <a href="#projects">Projects</a>
+                <a href="#whoami">Experience</a>
+                <a href="#myskills">Skills</a>
+                <a href="#mycerts">Certs</a>
+                <a href="assets/documents/Maze_Hart_Resume.pdf" target="_blank" rel="noopener">Resume&nbsp;<i class="fa fa-external-link" aria-hidden="true"></i></a>
+            </nav>
+        </aside>
+
+        <main class="content" id="top">
+            <div class="topbanner">
+                <h1>Hartheaded Labs</h1>
+            </div>
+
+            <section id="aboutme">
+                <h2>About Me</h2>
+                <div class="card split">
+                    <img src="assets/images/MyServer.jpg" alt="My homelab server" loading="lazy">
+                    <div>
+                        <p>I’m Maze, and I’m eager to showcase my knack for problem solving, IT systems engineering, programming, and anything else connected to a Bash shell! With over four years of enterprise IT operations experience, I’m well aware of the complications technology can cause when it’s not properly designed, tested, and implemented.</p>
+                        <p>Besides that, I love working on my Proxmox homelab. It’s been a fantastic sandbox for me to develop and host my web portfolio, learn Docker Compose for the services, and general problem solving!</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects">
+                <h2>Projects</h2>
+                <div class="grid three">
+                    <article class="card">
+                        <h3>Homelab (Proxmox VE)</h3>
+                        <ul>
+                            <li>Proxmox VE cluster hosted on an administration network; SOHO operates as a router on a stick.</li>
+                            <li>Build Docker Compose environments stored on Gitea to host services like a NAS, home media streaming, VPN endpoint, DNS, etc.</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Portfolio</h3>
+                        <ul>
+                            <li>Personal web portfolio (you’re looking at it!) hosted on DigitalOcean and developed using automated testing.</li>
+                            <li>Custom container build to pull website data, remove excessive applications, and host.</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>CI/CD Pipeline (GitHub Actions)</h3>
+                        <ul>
+                            <li>I’ve created a streamlined pipeline on GitHub to test/validate my code before updating my web portfolio!</li>
+                            <li>The testing environment is two Docker containers, a guest and a host. The guest takes the robots.txt file and verifies each webpage is readable before accepting the push request.</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section id="whoami">
+                <h2>Work Experience</h2>
+                <div class="timeline">
+                    <article class="card job">
+                        <h3>Hewlett-Packard <span class="client">(Client: Wells Fargo)</span></h3>
+                        <p class="meta">IT Operations Support Specialist II &middot; Irving, TX &middot; Feb 2025 &ndash; Present</p>
+                        <ul>
+                            <li>Responds to and provides support on L2 incident escalations for over 5,000 end users across 5 states.</li>
+                            <li>Serves as an escalation point for incident troubleshooting for registry, MacBook, Intune, and company systems and resources ranging from on-prem to the cloud.</li>
+                            <li>Resolves advanced Windows 10 and 11 issues with Registry Editor, PowerShell, and Control Panel, and macOS issues from the zsh/bash terminal.</li>
+                            <li>Wrote multiple scripts for technicians to resolve common Win11 issues such as failed application installs and folder/file permissions.</li>
+                            <li>Designed a ServiceNow dashboard for the in-person helpdesk that improved user queue management, making it more accessible for technicians to take notes.</li>
+                            <li>Troubleshoot and configure RSA tokens, VS Code, Python/Java user environments, Artifactory repositories, Copilot, and Office 365.</li>
+                            <li>Provides high-quality QA for new technology and equipment as well as QAing new offices and projects.</li>
+                        </ul>
+                    </article>
+                    <article class="card job">
+                        <h3>TEKsystems <span class="client">(Client: Hewlett-Packard)</span></h3>
+                        <p class="meta">IT Operations Support Specialist &middot; Irving, TX &middot; May 2023 &ndash; Feb 2025</p>
+                        <ul>
+                            <li>Served as a troubleshooting escalation point for the in-person tech help-desk across multiple campuses in DFW.</li>
+                            <li>Managed high-priority ticket queue, assisting hard-down users with step-by-step phone support and replacing computers in case of physical damage.</li>
+                            <li>Processed newly created incident reports into workable tickets for downstream technicians.</li>
+                            <li>Onboarded new employees by providing credentials, computers, and multi-factor authentication.</li>
+                            <li>Tested, validated, and refurbished turned-in equipment for reuse.</li>
+                            <li>Cleaned and sorted storerooms and equipment hot racks, implementing new processes that would make device handling and processing easier to track.</li>
+                        </ul>
+                    </article>
+                    <article class="card job">
+                        <h3>Oxford Solutions <span class="client">(Client: ViaPath Technologies)</span></h3>
+                        <p class="meta">IT Systems Technician &middot; Grand Prairie, TX &middot; Oct 2021 &ndash; Nov 2022</p>
+                        <ul>
+                            <li>Assembled, imaged, and configured Proxmox Dell and Supermicro blade servers before shipping to business clients.</li>
+                            <li>Wrote a script to automate basic server configuration, allowing me to work on multiple servers at a time.</li>
+                            <li>Served as backup for other departments, filling unique orders such as payment terminals, ID scanners, and charging rack carts.</li>
+                            <li>Imaged and tested networking switches, routers, and smart tablets to fulfill orders ahead of time.</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section id="myskills">
+                <h2>My Skills</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Virtualization &amp; Containers</h3>
+                        <p>I run a Proxmox VE homelab on an administration network, with a SOHO router on a stick. I have experience with both KVM/QEMU and LXC virtualization, plus Docker Compose environments for rapid testing and development.</p>
+                        <p>My compose files live in Gitea and host services like a Jellyfin media server, a NAS on TrueNAS, a VPN endpoint, DNS, game servers for friends, and a JuiceShop I use to practice web application security.</p>
+                    </article>
+                    <article class="card">
+                        <h3>CI/CD &amp; Version Control</h3>
+                        <p>I use GitHub Actions to pipeline tests and validates this site before anything ships: two Docker containers, a guest and a host, where the guest reads the robots.txt file and verifies each webpage is readable before the push is accepted.</p>
+                        <p>Once it passes, a custom alpine-nginx container pulls the site, strips out what it doesn't need, and serves it from DigitalOcean.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Automation &amp; Scripting</h3>
+                        <p>I automate the repetitive stuff. At HP I wrote scripts that let technicians resolve common Windows 11 issues like failed application installs and folder/file permissions.</p>
+                        <p>At home, I wrote a custom fan curve as a systemd service in Bash to keep my server cool and most importantly QUIET! I've also been picking up python projects to diversify my coding abilities.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Cloud Computing</h3>
+                        <p>I'm an AWS (Amazon Web Services) Certified Cloud Practitioner and have built a few labs with AWS, using it as a staging ground for this website.</p>
+                        <p>However, the service is tooo expensive long-term. I've switched to DigitalOcean as my main cloud provider</p>
+                    </article>
+                    <article class="card">
+                        <h3>Identity &amp; Endpoint Management</h3>
+                        <p>Day to day I work in Microsoft Entra, Intune, and Active Directory, supporting Microsoft MFA, RSA tokens, Global Protect, and Company Portal for thousands of end users.</p>
+                        <p>I also troubleshoot and configure the tools technicians rely on, like VSCode, Python/Java user environments, Artifactory repositories, Copilot, and Office 365.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Operations &amp; ITSM</h3>
+                        <p>I work L2 escalation incidents in ServiceNow, so I've seen a ton of dashboards. I designed a few ServiceNow dashboards that made the in-person helpdesk queue easier to manage and take notes in.</p>
+                        <p>I also handle endpoint troubleshooting and QA for new technology, equipment, and offices.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="mycerts">
+                <h2>Certifications</h2>
+                <div class="certs">
+                    <figure>
+                        <a href="assets/images/aws-ccp-certificate.png" target="_blank" rel="noopener">
+                            <img src="assets/images/aws-ccp-certificate.png" alt="AWS Certified Cloud Practitioner certificate" loading="lazy">
+                        </a>
+                        <figcaption><strong>AWS Certified Cloud Practitioner</strong><br>AWS CLF-C02 &middot; May 2026</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="assets/images/comptia-security-plus-certificate.png" target="_blank" rel="noopener">
+                            <img src="assets/images/comptia-security-plus-certificate.png" alt="CompTIA Security+ certificate" loading="lazy">
+                        </a>
+                        <figcaption><strong>CompTIA Security+</strong><br>CompTIA SY0-701 &middot; Sep 2025</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <footer class="footer">&copy; Hartheaded Labs</footer>
+        </main>
+    </div>
+</body>
+</html>
