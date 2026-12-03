@@ -1,0 +1,22 @@
+name: webServerTest
+
+on:
+  push:
+    branches: [ "testing" ]
+  pull_request:
+    branches: [ "testing" ]
+
+jobs:
+
+  build:
+
+    # runs-on: [ubuntu-latest]
+    runs-on: [self-hosted]
+
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v7
+    - name: Run Tests
+      run: chmod +x *.sh && ./runActions.sh
+    - name: Push to Main
+      run: ./pushToMain.sh
