@@ -21,7 +21,7 @@ commandChecker(){
 pushToMain(){
     gitIdentity
     git checkout origin main
-    git merge origin testing -X theirs -m "$(git log origin/testing -1)"
+    git merge origin/testing -X theirs -m "$(git log origin/testing -1)"
     git push
 }
 
