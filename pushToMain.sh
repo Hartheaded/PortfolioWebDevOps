@@ -20,13 +20,9 @@ commandChecker(){
 
 pushToMain(){
     gitIdentity
-    stageChanges
-    git checkout testing
-    git pull origin testing
-    git checkout main
-    git pull origin main
-    git merge testing --rebase
-    git push origin main
+    git checkout origin main
+    git merge origin testing -X theirs -m "$(git log origin/testing -1)"
+    git push
 }
 
 pushToMain
