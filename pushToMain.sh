@@ -25,7 +25,7 @@ pushToMain(){
     git pull origin testing
     git checkout main
     git pull origin main
-    git merge testing
+    git merge testing --rebase
     git push origin main
 }
 
