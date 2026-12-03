@@ -21,13 +21,11 @@ commandChecker(){
 pushToMain(){
     gitIdentity
     stageChanges
-    git fetch origin
     git checkout testing
-
+    git pull origin testing
     git checkout main
-    git merge origin/main
-
-    git merge -X theirs testing
+    git pull origin main
+    git merge testing
     git push origin main
 }
 
