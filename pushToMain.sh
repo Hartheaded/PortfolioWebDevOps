@@ -5,6 +5,7 @@ gitIdentity(){
         git config --global user.name "homelab agent"
         git config --global user.email "automation@hartheadedlabs.com"
     fi
+
 }
 
 # stageChanges(){
@@ -20,6 +21,7 @@ commandChecker(){
 
 pushToMain(){
     gitIdentity
+    git config pull.rebase true
     git checkout main
     git pull origin main
     git merge origin/testing -X theirs -m "$(git log origin/testing -1)"
