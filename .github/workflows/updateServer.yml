@@ -20,7 +20,7 @@ jobs:
     #     directory: ./html
     - name: Update Server
       run: |
-        cp -r ./* ~/PortfolioWebDevOps/
+        cp -rf ./* ~/PortfolioWebDevOps/
         cd ~/PortfolioWebDevOps/
         docker compose down
         docker compose up -d
