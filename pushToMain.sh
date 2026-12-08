@@ -19,7 +19,7 @@ pushToMain(){
     stageChanges
     git checkout main
     git pull origin main
-    git merge origin/testing -X theirs -m "$(git log origin/testing -1)"
+    git merge origin/testing -X theirs -a -m "$(git log origin/testing -1)"
     git push
 }
 
