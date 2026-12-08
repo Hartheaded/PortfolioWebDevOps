@@ -35,7 +35,7 @@ try:
     options=defaultChromeOptions()
     driver=webdriver.Chrome(options=options)
     sitemap=siteMap()
-    guestLaunch( "http://localhost:8080/", sitemap)
+    guestLaunch( "http://localhost:8080", sitemap)
     exit_code = 0
 except:
     exit_code = 1
