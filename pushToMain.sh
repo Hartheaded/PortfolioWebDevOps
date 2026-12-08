@@ -21,8 +21,6 @@ commandChecker(){
 pushToMain(){
     gitIdentity
     stageChanges
-    git checkout testing
-    git pull origin testing
     git checkout main
     git pull origin main
     git merge testing
