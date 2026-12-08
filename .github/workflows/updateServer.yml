@@ -20,7 +20,9 @@ jobs:
     #     directory: ./html
     - name: Update Server
       run: |
-        cp -rf ./* ~/PortfolioWebDevOps/
+        rm -rf ~/PortfolioWebDevOps
+        mkdir ~/PortfolioWebDevOps
+        cp -rf ./* ~/PortfolioWebDevOps/ && chmod -R 754 ~/PortfolioWebDevOps/html
         cd ~/PortfolioWebDevOps/
         docker compose down
         docker compose up -d
