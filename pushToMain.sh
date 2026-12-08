@@ -8,11 +8,6 @@ gitIdentity(){
 
 }
 
-# stageChanges(){
-#     git add .
-#     git commit -m "$(git log -1)"
-# }
-
 commandChecker(){
     if [[ $? -ne 0 ]]; then
         exit $?

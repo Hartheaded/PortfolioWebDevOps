@@ -17,7 +17,7 @@ services:
       - "8080:80"
       - "8787:443"
     volumes:
-      - $PWD/html:/usr/local/apache2/htdocs/:ro
+      - ./html:/usr/local/apache2/htdocs/:ro
     networks:
       - web
   

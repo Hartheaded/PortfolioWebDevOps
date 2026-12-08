@@ -1,0 +1,23 @@
+name: Update Server
+
+on:
+  push:
+    branches: [ "main" ]
+
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: [self-hosted]
+
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v7
+    - name: Test Website Code
+      uses: anishathalye/proof-html@v2
+      with:
+        directory: ./html
+    - name: Update Server
+      run: cp -r ./* ~/PortfolioWebDevOps/
+        
