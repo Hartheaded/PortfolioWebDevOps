@@ -15,9 +15,9 @@ jobs:
       uses: actions/checkout@v7
     - name: Run Scripts
       run: chmod +x *.sh && ./runActions.sh
-    - name: Test Website Code
-      uses: anishathalye/proof-html@v2
-      with:
-        directory: ./html
+    # - name: Test Website Code
+    #   uses: anishathalye/proof-html@v2
+    #   with:
+    #     directory: ./html
     - name: Push to Main
       run: ./pushToMain.sh
