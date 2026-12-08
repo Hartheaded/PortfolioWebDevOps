@@ -11,6 +11,7 @@ gitIdentity(){
 pushToMain(){
     gitIdentity
     git checkout main
+    git pull origin main
     git config pull.rebase true
     git pull origin testing
     git commit -a -m "$(git log origin/testing -1)"
