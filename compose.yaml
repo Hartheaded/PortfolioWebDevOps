@@ -14,8 +14,8 @@ services:
     container_name: httpd
     restart: unless-stopped
     ports:
-      - "8080:80"
-      - "8787:443"
+      - "${WEB_PORT:-8080}:80"
+      - "${WEB_PORT_SSL:-8081}:443"
     volumes:
       - ./html:/usr/local/apache2/htdocs/:ro
     networks:

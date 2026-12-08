@@ -1,7 +1,12 @@
 import os
-from selenium import webdriver
-import logging
 import sys
+from selenium import webdriver
+from dotenv import load_dotenv
+try:
+    load_dotenv()
+except:
+    pass
+
 
 def guestLaunch(url, testlist):
     for i in testlist:
@@ -31,11 +36,10 @@ def defaultChromeOptions():
 
 
 try: 
-    logging.basicConfig(level=logging.DEBUG)
     options=defaultChromeOptions()
     driver=webdriver.Chrome(options=options)
     sitemap=siteMap()
-    guestLaunch( "http://localhost:8080", sitemap)
+    guestLaunch( f"http://localhost:{os.getenv('WEB_PORT')}", sitemap)
     exit_code = 0
 except:
     exit_code = 1
