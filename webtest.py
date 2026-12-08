@@ -6,11 +6,11 @@ import sys
 def guestLaunch(url, testlist):
     for i in testlist:
         try:
-            driver.get(f"{url}{i}")
+            driver.get(f"{url}/{i}")
             driver.implicitly_wait(2)
-            print(f"SUCCESS: {url}{i}")
+            print(f"SUCCESS: {url}/{i}")
         except:
-            print(f"FAILED ON: {url}{i}")
+            print(f"FAILED ON: {url}/{i}")
             driver.quit()
     driver.quit()
 
