@@ -19,5 +19,9 @@ jobs:
     #   with:
     #     directory: ./html
     - name: Update Server
-      run: cp -r ./* ~/PortfolioWebDevOps/
+      run: |
+        cp -r ./* ~/PortfolioWebDevOps/
+        cd ~/PortfolioWebDevOps/
+        docker compose down
+        docker compose up -d
         
