@@ -10,7 +10,6 @@ gitIdentity(){
 
 pushToMain(){
     gitIdentity
-    stageChanges
     git checkout main
     git pull origin testing
     git commit -a -m "$(git log origin/testing -1)"

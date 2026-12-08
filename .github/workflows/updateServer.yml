@@ -12,19 +12,15 @@ jobs:
     runs-on: [self-hosted]
 
     steps:
-    - name: Checkout Code
-      uses: actions/checkout@v7
-    # - name: Test Website Code
-    #   uses: anishathalye/proof-html@v2
-    #   with:
-    #     directory: ./html
-    - name: Update Server
+    - name: Shutdown server and clean house
       run: |
-        mkdir ~/Update/
-        rm -rf ~/PortfolioWebDevOps
-        mkdir ~/PortfolioWebDevOps
-        mv -rf ./* ~/Update/* && chmod -R 754 ~/PortfolioWebDevOps/html
-        cd ~/PortfolioWebDevOps/
+        cd ~/PortfolioWebDevOps
         docker compose down
+        cd .. && rm -rf PortfolioWebDevOps
+    - name: Pull new content
+      uses: actions/checkout@v7
+    - name: Restart Server
+      run: | 
+        cd PortfolioWebDevOps
         docker compose up -d
         
