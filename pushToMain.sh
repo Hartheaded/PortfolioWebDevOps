@@ -8,21 +8,14 @@ gitIdentity(){
 
 }
 
-commandChecker(){
-    if [[ $? -ne 0 ]]; then
-        exit $?
-    fi
-}
-
 pushToMain(){
     gitIdentity
     stageChanges
     git checkout main
-    git pull origin main
-    git merge origin/testing -X theirs -a -m "$(git log origin/testing -1)"
+    git pull origin testing
+    git commit -a -m "$(git log origin/testing -1)"
     git push
 }
 
 pushToMain
-commandChecker
 exit $?
