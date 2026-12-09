@@ -15,7 +15,7 @@ jobs:
       run: | 
        pwd
        rm -rf PortfolioWebDevOps
-       git clone git@github.com:Hartheaded/PortfolioWebDevOps.git
+       git clone git@github.com:Hartheaded/PortfolioWebDevOps.git && cd PortfolioWebDevOps
     - name: Run Scripts
       run: chmod +x *.sh && ./runActions.sh
     - name: Push to Main
