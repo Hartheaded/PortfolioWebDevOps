@@ -11,14 +11,14 @@ jobs:
     runs-on: [self-hosted]
 
     steps:
-    - name: Clone Code
+    - name: Clone Code and run scripts
       run: | 
        pwd
        rm -rf PortfolioWebDevOps
        git clone git@github.com:Hartheaded/PortfolioWebDevOps.git && cd PortfolioWebDevOps
-    - name: Run Scripts
-      run: chmod +x *.sh && ./runActions.sh
+       chmod +x *.sh && ./runActions.sh
     - name: Push to Main
       run: |
-       git fetch origin
+       cd ~/PortfolioWebDevOps
+       git fetch --all
        git push origin origin/testing:main
