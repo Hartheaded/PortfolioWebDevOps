@@ -12,7 +12,7 @@ pushToMain(){
     gitIdentity
     git checkout main
     git pull origin main
-    git merge testing --allow-unrelated-histories
+    git merge -X theirs origin/testing --allow-unrelated-histories
 }
 
 pushToMain
