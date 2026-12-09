@@ -12,14 +12,14 @@ jobs:
     runs-on: [self-hosted]
 
     steps:
-    - name: Shutdown server and clean house
+    - name: Shutdown server
       run: |
         cd ~/PortfolioWebDevOps
         docker compose down
-        cd .. && rm -rf PortfolioWebDevOps
-    - name: Start Server
+    - name: Update and Start Server
       run: | 
-        git clone git@github.com:Hartheaded/PortfolioWebDevOps.git
-        cd ~/PortfolioWebDevOps
+        git fetch --all
+        git pull origin main
+        git checkout main
         docker compose up -d
         
