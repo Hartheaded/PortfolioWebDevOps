@@ -20,4 +20,4 @@ jobs:
     - name: Push to Main
       run: |
        git fetch origin
-       git push origin origin/testing:origin/main
+       git push origin origin/testing:main
