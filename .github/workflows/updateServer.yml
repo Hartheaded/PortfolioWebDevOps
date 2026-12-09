@@ -18,8 +18,9 @@ jobs:
         docker compose down
     - name: Update and Start Server
       run: | 
-        git fetch --all
-        git pull origin main
-        git checkout main
-        docker compose up -d
+       cd ~/PortfolioWebDevOps
+       git fetch --all
+       git pull origin main
+       git checkout main
+       docker compose up -d
         
