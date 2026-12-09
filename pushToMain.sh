@@ -12,6 +12,7 @@ pushToMain(){
     gitIdentity
     git fetch origin
     git push origin/testing:origin/main
+}
 
 pushToMain
 exit $?
