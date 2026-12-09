@@ -10,7 +10,9 @@ gitIdentity(){
 
 pushToMain(){
     gitIdentity
-    git push origin testing:main
+    git checkout main
+    git pull origin main
+    git merge testing
 }
 
 pushToMain
