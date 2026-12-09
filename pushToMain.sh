@@ -10,8 +10,8 @@ gitIdentity(){
 
 pushToMain(){
     gitIdentity
-    git checkout main
-    git pull origin main
+    git checkout HEAD
+    git pull HEAD
     git merge -X theirs origin/testing --allow-unrelated-histories --rebase
 }
 
