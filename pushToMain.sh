@@ -11,7 +11,7 @@ gitIdentity(){
 pushToMain(){
     gitIdentity
     git fetch origin
-    git push origin origin/testing:origin/main
+    git push origin refs/remotes/origin/testing:refs/heads/origin/main
 }
 
 pushToMain
