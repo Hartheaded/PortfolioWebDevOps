@@ -14,6 +14,7 @@ jobs:
     - name: Clone Code
       run: | 
        pwd
+       rm -rf PortfolioWebDevOps
        git clone git@github.com:Hartheaded/PortfolioWebDevOps.git
     - name: Run Scripts
       run: chmod +x *.sh && ./runActions.sh
